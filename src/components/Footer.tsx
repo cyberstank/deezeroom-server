@@ -29,7 +29,7 @@ const Footer = () => {
         </a>{' '}
         •{' '}
         <a
-          href="https://github.com/jesuisstan/deezeroom-server"
+          href="https://github.com/cyberstank/deezeroom-server"
           style={{ color: '#00babc', textDecoration: 'none' }}
           target="_blank"
           rel="noopener noreferrer"
