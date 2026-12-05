@@ -20,7 +20,7 @@ const Footer = () => {
         </a>{' '}
         API Server • Built with Next.js & GraphQL Yoga • Created by{' '}
         <a
-          href="https://www.krivtsoff.site/"
+          href="https://www.krivtsoff.online/"
           style={{ color: '#00babc', textDecoration: 'none' }}
           target="_blank"
           rel="noopener noreferrer"
