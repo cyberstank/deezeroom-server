@@ -1,6 +1,6 @@
 # DeezerRoom Server
 
-GraphQL API server for [DeezerRoom](https://deezeroom.expo.app) [application](https://github.com/jesuisstan/deezeroom).
+GraphQL API server for [DeezerRoom](https://deezeroom.expo.app) [application](https://github.com/cyberstank/deezeroom).
 
 ## Tech Stack
 
